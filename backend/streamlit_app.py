@@ -527,7 +527,7 @@ def ml_predict(text, model, tfidf, le):
 # ============================================================
 # YOUTUBE API INTEGRATION
 # ============================================================
-YOUTUBE_API_KEY = "AIzaSyCZ6QLP_f8vw66d-0WEy6MB2-7NRySXf4M"
+YOUTUBE_API_KEY = "AIzaSyAropVVWG-c20_9EPASFYuB5u5wywc2Teg"
 
 def search_youtube(query, max_results=5):
     """Search YouTube for songs using the YouTube Data API v3."""
